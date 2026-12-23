@@ -1,0 +1,32 @@
+{
+    "name": "FREEFLIX",
+    "description": "Your Entertainment. Your Library. Your Freedom. (Powered by Jellyfin)",
+    "lang": "en-US",
+    "short_name": "FREEFLIX",
+    "start_url": "index.html#/home",
+    "theme_color": "#09090b",
+    "background_color": "#09090b",
+    "display": "standalone",
+    "icons": [
+        {
+            "sizes": "72x72",
+            "src": "favicons/touchicon72.png",
+            "type": "image/png"
+        },
+        {
+            "sizes": "114x114",
+            "src": "favicons/touchicon114.png",
+            "type": "image/png"
+        },
+        {
+            "sizes": "144x144",
+            "src": "favicons/touchicon144.png",
+            "type": "image/png"
+        },
+        {
+            "sizes": "512x512",
+            "src": "favicons/touchicon512.png",
+            "type": "image/png"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "FREEFLIX",
+  "tagline": "Your Entertainment. Your Library. Your Freedom.",
+  "engine": "Jellyfin Open-Source Media Server (GPL-2.0-or-later)",
+  "colors": {
+    "bgCanvas": "#09090B",
+    "bgSurface": "#121216",
+    "bgElevated": "#1A1A22",
+    "accentPrimary": "#E63946",
+    "accentPrimaryHover": "#FF4D5A",
+    "accentHighlight": "#F4A261",
+    "textPrimary": "#F4F4F6",
+    "textSecondary": "#A1A1AA",
+    "textMuted": "#71717A"
+  },
+  "typography": {
+    "display": "Outfit",
+    "body": "Inter"
+  }
+}

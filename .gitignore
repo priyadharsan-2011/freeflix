@@ -1,0 +1,24 @@
+# Runtime & generated local data
+data/
+cache/
+demo-media/
+media/
+
+# .NET build artifacts
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+
+# Node build artifacts
+**/node_modules/
+freeflix-ui/dist/
+web/dist/
+*.log
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.env
+.env.*

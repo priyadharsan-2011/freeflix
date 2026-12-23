@@ -1,0 +1,14 @@
+.git
+**/bin
+**/obj
+**/node_modules
+freeflix-ui/dist
+web/dist
+data
+cache
+demo-media
+media
+*.log
+.DS_Store
+.env
+.env.*

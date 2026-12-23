@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Freeflix">
+  <defs>
+    <linearGradient id="ff-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17171C"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="ff-accent" x1="14" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4D5A"/>
+      <stop offset="55%" stop-color="#E63946"/>
+      <stop offset="100%" stop-color="#B91C2B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#ff-bg)" stroke="#2A2A32" stroke-width="1.5"/>
+  <!-- Stylized geometric F fused with a forward cinema play prism -->
+  <path d="M18 14h29l-4.5 9H27.5v8.5H41l-4 8.5H27.5V50H18V14Z" fill="url(#ff-accent)"/>
+  <path d="M43 32l8.5 5.2L43 42.4V32Z" fill="#F4A261"/>
+</svg>

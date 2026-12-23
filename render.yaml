@@ -1,0 +1,22 @@
+# Render Blueprint for FREEFLIX (Docker runtime)
+# Note on Render Free Tier:
+#   - 512 MB RAM / 0.1 CPU, spins down after 15 min idle (~1 min cold start)
+#   - Ephemeral disk (media files and SQLite DB reset on restart/redeploy)
+#   - Best for live UI/API demos; for permanent large media libraries, use
+#     Oracle Cloud Always Free (2 OCPU / 12 GB ARM + 200 GB disk) or self-host
+#     with Docker + Cloudflare Tunnel.
+
+services:
+  - type: web
+    name: freeflix
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8096"
+      - key: FREEFLIX_ALLOW_REGISTRATION
+        value: "true"
+      - key: TZ
+        value: "UTC"

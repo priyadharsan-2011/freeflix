@@ -1,0 +1,20 @@
+services:
+  freeflix:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: freeflix
+    restart: unless-stopped
+    ports:
+      - "8096:8096"
+    environment:
+      - TZ=UTC
+      - FREEFLIX_ALLOW_REGISTRATION=true
+    volumes:
+      - freeflix_config:/config
+      - freeflix_cache:/cache
+      - ./media:/media:ro
+
+volumes:
+  freeflix_config:
+  freeflix_cache:

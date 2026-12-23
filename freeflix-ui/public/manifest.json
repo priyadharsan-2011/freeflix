@@ -1,0 +1,16 @@
+{
+  "name": "FREEFLIX",
+  "short_name": "FREEFLIX",
+  "description": "Your Entertainment. Your Library. Your Freedom.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#e63946",
+  "icons": [
+    {
+      "src": "./freeflix-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
